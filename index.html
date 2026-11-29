@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>デジモンアリシオン プレイ日記</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif; background-color: #f1f5f9; color: #1e293b; line-height: 1.7; }
+    .container { max-width: 820px; margin: 0 auto; padding: 0 16px; }
+
+    /* ヘッダー */
+    .site-header { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: #fff; padding: 48px 0; border-bottom: 4px solid #dc2626; }
+    .site-title { font-size: 28px; font-weight: bold; margin-bottom: 10px; }
+    .site-desc { font-size: 14px; color: #cbd5e1; }
+
+    /* 見出し */
+    .list-heading { font-size: 18px; margin: 32px 0 16px; padding-left: 12px; border-left: 5px solid #dc2626; color: #0f172a; }
+
+    /* 記事一覧カード */
+    .post-list { display: flex; flex-direction: column; gap: 16px; }
+    .post-card { display: block; background-color: #fff; padding: 24px; border-radius: 10px; text-decoration: none; color: inherit; border: 1px solid #e2e8f0; box-shadow: 0 2px 6px rgba(0,0,0,0.04); transition: transform 0.15s, border-color 0.15s; }
+    .post-card:hover { transform: translateY(-2px); border-color: #dc2626; }
+    .post-meta { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; font-size: 13px; color: #64748b; }
+    .tag { background-color: #fee2e2; color: #b91c1c; font-size: 11px; font-weight: bold; padding: 2px 8px; border-radius: 4px; }
+    .post-title { font-size: 20px; font-weight: bold; color: #0f172a; margin-bottom: 8px; }
+    .post-excerpt { font-size: 14px; color: #475569; }
+
+    /* フッター */
+    .site-footer { text-align: center; padding: 32px 0; margin-top: 40px; font-size: 13px; color: #64748b; }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <h1 class="site-title">デジモンアリシオン プレイ日記</h1>
+      <p class="site-desc">デジカ未経験者によるデジモンアリシオン備忘録・デッキメモ</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2 class="list-heading">最新の記事一覧</h2>
+
+    <div class="post-list">
+      <!-- 1本目の記事へのリンクカード -->
+      <a href="post1.html" class="post-card">
+        <div class="post-meta">
+          <time>2026.11.29</time>
+          <span class="tag">雑記</span>
+        </div>
+        <h3 class="post-title">デジモンアリシオン参戦</h3>
+        <p class="post-excerpt">デジカ未経験からプラチナ帯到達までの雑感。</p>
+      </a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 デジモンアリシオン プレイ日記</p>
+  </footer>
+
+</body>
+</html>
